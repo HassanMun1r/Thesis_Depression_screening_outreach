@@ -1,0 +1,18 @@
+# Participant-level output. The notebook writes these files again on every run.
+outreach_results/tables/insured_adult_cohort.csv
+outreach_results/tables/frozen_predictions.csv
+outreach_results/tables/development_folds.csv
+
+# NHANES source files are public and are downloaded separately (see README.md)
+nhanes_data/
+*.xpt
+
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Editors and OS
+.DS_Store
+~$*

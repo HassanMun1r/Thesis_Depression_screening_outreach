@@ -1,0 +1,35 @@
+Group,Selected (%),Precision (%),Recall (%),Calibration gap (pp),Missed per 100
+Age group,,,,,
+  20–39 years,29.1,23.3,41.7,7.9,9.5
+  40–59 years,14.8,21.1,30.1,3.6,7.3
+  60 years or older,15.6,20.4,36.9,0.8,5.5
+Sex,,,,,
+  Female,28.5,22.0,45.0,4.3,7.7
+  Male,10.9,22.1,25.2,4.0,7.2
+Coverage type,,,,,
+  Private,0.065,Withheld,Withheld,5.2,Withheld
+  Medicare,12.4,16.6,24.3,0.5,6.4
+  Medicaid or CHIP,93.9,26.0,93.8,7.1,1.6
+  Medicare and Medicaid,84.9,25.5,93.5,6.4,1.5
+  Other,40.6,16.4,44.1,4.8,8.4
+Family income-to-poverty ratio,,,,,
+  Below 1.0,55.1,28.4,62.5,12.0,9.4
+  1.0 to below 2.0,36.8,25.9,51.8,7.8,8.9
+  2.0 to below 4.0,15.4,18.1,25.4,3.9,8.2
+  4.0 or above,5.7,7.9,6.7,1.4,6.2
+  Unknown,22.6,17.6,40.8,1.9,5.8
+Education,,,,,
+  Below high school,42.5,28.7,68.1,6.8,5.7
+  High school or GED,30.6,21.6,47.4,4.6,7.3
+  Some college or associate degree,21.0,22.2,35.5,5.1,8.5
+  College graduate or above,8.1,15.7,15.4,2.6,7.0
+Marital status,,,,,
+  Partnered,12.9,19.4,29.2,1.9,6.1
+  Previously married,28.9,24.9,48.9,5.1,7.5
+  Never married,32.9,22.7,39.6,9.8,11.4
+Race and ethnicity,,,,,
+  Non-Hispanic White,15.0,23.9,31.4,4.4,7.8
+  Non-Hispanic Black,37.0,19.5,53.5,3.0,6.3
+  Mexican American,27.4,Withheld,Withheld,6.2,Withheld
+  Other Hispanic,32.4,18.3,Withheld,3.1,Withheld
+  Other or multiracial,27.7,30.0,51.5,7.2,7.8

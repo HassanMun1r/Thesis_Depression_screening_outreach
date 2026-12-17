@@ -1,0 +1,6 @@
+Model,AUROC 2017–Mar 2020,AUROC 2021–2023,Predicted 2021–2023,Observed 2021–2023,Recall 2021–2023
+Constant prevalence,0.500,0.500,7.1%,11.8%,20.0%
+Insurer logistic,0.688,0.647,7.7%,11.8%,37.2%
+Insurer boosting,0.679,0.619,7.7%,11.8%,36.4%
+Expanded logistic,0.748,0.736,7.2%,11.8%,50.3%
+Expanded boosting,0.749,0.734,7.0%,11.8%,48.9%

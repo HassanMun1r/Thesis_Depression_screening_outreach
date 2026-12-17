@@ -1,0 +1,22 @@
+cycle,role,module,source_rows,codebook
+2015-2016,Development,DEMO,9971,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm
+2015-2016,Development,HIQ,9971,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HIQ_I.htm
+2015-2016,Development,HUQ,9971,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HUQ_I.htm
+2015-2016,Development,SLQ,6327,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SLQ_I.htm
+2015-2016,Development,DIQ,9575,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DIQ_I.htm
+2015-2016,Development,BPQ,6327,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BPQ_I.htm
+2015-2016,Development,DPQ,5735,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DPQ_I.htm
+2017-March-2020,No-break test,DEMO,15560,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.htm
+2017-March-2020,No-break test,HIQ,15560,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HIQ.htm
+2017-March-2020,No-break test,HUQ,15560,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HUQ.htm
+2017-March-2020,No-break test,SLQ,10195,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SLQ.htm
+2017-March-2020,No-break test,DIQ,14986,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DIQ.htm
+2017-March-2020,No-break test,BPQ,10195,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPQ.htm
+2017-March-2020,No-break test,DPQ,8965,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DPQ.htm
+2021-2023,Post-pandemic test,DEMO,11933,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm
+2021-2023,Post-pandemic test,HIQ,11933,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HIQ_L.htm
+2021-2023,Post-pandemic test,HUQ,11933,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HUQ_L.htm
+2021-2023,Post-pandemic test,SLQ,8501,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.htm
+2021-2023,Post-pandemic test,DIQ,11744,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.htm
+2021-2023,Post-pandemic test,BPQ,8501,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPQ_L.htm
+2021-2023,Post-pandemic test,DPQ,6337,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.htm

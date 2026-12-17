@@ -1,0 +1,3 @@
+feature_set,complete_n,events,numerator_df,denominator_df,adjusted_wald_f,p_value
+Insurer,15296,1495,7,49,4.504177944366299,0.0006144569460080524
+Expanded,13466,1292,21,35,2.019048691810661,0.03206912094718021

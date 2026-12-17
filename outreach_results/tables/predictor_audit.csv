@@ -1,0 +1,37 @@
+cycle,feature,model_use,missing_n,missing_pct
+2015-2016,age,Insurer + expanded,0,0.0
+2015-2016,sex,Insurer + expanded,0,0.0
+2015-2016,coverage,Insurer + expanded,32,0.798801797304044
+2015-2016,diabetes,Insurer + expanded,3,0.07488766849725412
+2015-2016,hypertension,Insurer + expanded,3,0.07488766849725412
+2015-2016,race_ethnicity,Expanded,0,0.0
+2015-2016,education,Expanded,1,0.024962556165751375
+2015-2016,marital,Expanded,1,0.024962556165751375
+2015-2016,poverty_ratio,Expanded,379,9.46080878681977
+2015-2016,sleep_hours,Expanded,21,0.5242136794807789
+2015-2016,self_rated_health,Expanded,7,0.1747378931602596
+2015-2016,usual_care,Expanded,0,0.0
+2017-March-2020,age,Insurer + expanded,0,0.0
+2017-March-2020,sex,Insurer + expanded,0,0.0
+2017-March-2020,coverage,Insurer + expanded,50,0.7562008469449486
+2017-March-2020,diabetes,Insurer + expanded,3,0.045372050816696916
+2017-March-2020,hypertension,Insurer + expanded,7,0.10586811857229281
+2017-March-2020,race_ethnicity,Expanded,0,0.0
+2017-March-2020,education,Expanded,4,0.06049606775559589
+2017-March-2020,marital,Expanded,4,0.06049606775559589
+2017-March-2020,poverty_ratio,Expanded,809,12.235329703569269
+2017-March-2020,sleep_hours,Expanded,49,0.7410768300060496
+2017-March-2020,self_rated_health,Expanded,6,0.09074410163339383
+2017-March-2020,usual_care,Expanded,3,0.045372050816696916
+2021-2023,age,Insurer + expanded,0,0.0
+2021-2023,sex,Insurer + expanded,0,0.0
+2021-2023,coverage,Insurer + expanded,35,0.7271971743195512
+2021-2023,diabetes,Insurer + expanded,0,0.0
+2021-2023,hypertension,Insurer + expanded,2,0.0415541242468315
+2021-2023,race_ethnicity,Expanded,0,0.0
+2021-2023,education,Expanded,2,0.0415541242468315
+2021-2023,marital,Expanded,4,0.083108248493663
+2021-2023,poverty_ratio,Expanded,559,11.614377726989405
+2021-2023,sleep_hours,Expanded,46,0.9557448576771245
+2021-2023,self_rated_health,Expanded,2,0.0415541242468315
+2021-2023,usual_care,Expanded,1,0.02077706212341575

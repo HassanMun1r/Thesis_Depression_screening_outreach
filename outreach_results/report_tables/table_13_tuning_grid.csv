@@ -1,0 +1,13 @@
+Predictor set,Algorithm,Setting,Positives per 100,Range over folds,Average precision,Selected
+Insurer,Logistic regression,C = 0.05,16.1,14.5–17.7,0.168,
+Insurer,Logistic regression,C = 0.25,16.4,14.3–18.8,0.163,Yes
+Insurer,Logistic regression,C = 1.0,16.1,13.3–18.8,0.164,
+Insurer,Gradient boosting,3 leaves,16.4,15.2–18.4,0.173,Yes
+Insurer,Gradient boosting,7 leaves,16.1,15.1–17.2,0.180,
+Insurer,Gradient boosting,15 leaves,15.7,14.0–17.3,0.177,
+Expanded,Logistic regression,C = 0.05,22.6,21.3–24.4,0.259,
+Expanded,Logistic regression,C = 0.25,22.5,19.2–25.7,0.284,
+Expanded,Logistic regression,C = 1.0,23.0,21.0–25.5,0.280,Yes
+Expanded,Gradient boosting,3 leaves,23.5,21.5–27.3,0.298,Yes
+Expanded,Gradient boosting,7 leaves,22.7,21.0–26.1,0.294,
+Expanded,Gradient boosting,15 leaves,21.7,18.8–25.1,0.263,

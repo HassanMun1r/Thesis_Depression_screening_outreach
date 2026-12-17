@@ -1,0 +1,41 @@
+Version,Mean predicted,Gap (pp),Brier score,AUROC,Positives per 100
+"Insurer logistic, 2017–Mar 2020",,,,,
+  Frozen model,7.4%,0.9,0.073,0.688,18.0
+  Intercept correction,8.3%,0.0,0.073,0.687,18.2
+  Intercept and slope,8.3%,0.0,0.073,0.685,18.2
+  Local refit,8.3%,0.0,0.073,0.695,18.8
+"Insurer boosting, 2017–Mar 2020",,,,,
+  Frozen model,7.4%,0.9,0.072,0.679,18.2
+  Intercept correction,8.3%,0.0,0.072,0.677,18.1
+  Intercept and slope,8.3%,0.0,0.073,0.673,18.2
+  Local refit,8.2%,0.1,0.073,0.689,17.7
+"Expanded logistic, 2017–Mar 2020",,,,,
+  Frozen model,7.3%,0.9,0.070,0.748,22.1
+  Intercept correction,8.3%,0.0,0.070,0.748,22.2
+  Intercept and slope,8.3%,0.0,0.070,0.745,22.3
+  Local refit,8.3%,0.0,0.070,0.747,21.7
+"Expanded boosting, 2017–Mar 2020",,,,,
+  Frozen model,7.3%,1.0,0.070,0.749,21.8
+  Intercept correction,8.3%,0.0,0.070,0.748,22.1
+  Intercept and slope,8.3%,0.0,0.070,0.744,22.1
+  Local refit,8.3%,0.0,0.070,0.737,21.0
+"Insurer logistic, 2021–2023",,,,,
+  Frozen model,7.7%,4.1,0.103,0.647,22.0
+  Intercept correction,11.8%,0.1,0.102,0.645,22.2
+  Intercept and slope,11.7%,0.1,0.101,0.643,22.3
+  Local refit,11.8%,0.1,0.101,0.677,21.4
+"Insurer boosting, 2021–2023",,,,,
+  Frozen model,7.7%,4.1,0.103,0.619,21.5
+  Intercept correction,11.8%,0.1,0.103,0.619,21.8
+  Intercept and slope,11.7%,0.1,0.102,0.611,22.1
+  Local refit,11.8%,0.0,0.101,0.665,21.8
+"Expanded logistic, 2021–2023",,,,,
+  Frozen model,7.2%,4.6,0.097,0.736,29.7
+  Intercept correction,11.8%,0.1,0.097,0.736,30.0
+  Intercept and slope,11.7%,0.1,0.095,0.735,30.3
+  Local refit,11.8%,0.0,0.095,0.747,27.2
+"Expanded boosting, 2021–2023",,,,,
+  Frozen model,7.0%,4.8,0.098,0.734,28.9
+  Intercept correction,11.8%,0.1,0.095,0.733,28.7
+  Intercept and slope,11.7%,0.1,0.095,0.732,28.4
+  Local refit,11.8%,0.0,0.095,0.742,27.2

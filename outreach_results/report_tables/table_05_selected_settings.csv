@@ -1,0 +1,5 @@
+Predictor set,Algorithm,Selected setting,Positives per 100,Average precision
+Insurer,Logistic regression,C = 0.25,16.4,0.163
+Insurer,Gradient boosting,3 leaves,16.4,0.173
+Expanded,Logistic regression,C = 1.0,23.0,0.280
+Expanded,Gradient boosting,3 leaves,23.5,0.298

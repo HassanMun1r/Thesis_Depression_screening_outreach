@@ -1,0 +1,13 @@
+Predictor,Model use,2015–2016,2017–Mar 2020,2021–2023
+Age,Both,0.0,0.0,0.0
+Sex,Both,0.0,0.0,0.0
+Coverage type,Both,0.8,0.8,0.7
+Diagnosed diabetes,Both,0.1,0.0,0.0
+Diagnosed hypertension,Both,0.1,0.1,0.0
+Race and ethnicity,Expanded,0.0,0.0,0.0
+Education,Expanded,0.0,0.1,0.0
+Marital status,Expanded,0.0,0.1,0.1
+Income-to-poverty ratio,Expanded,9.5,12.2,11.6
+Workday sleep duration,Expanded,0.5,0.7,1.0
+Self-rated health,Expanded,0.2,0.1,0.0
+Usual source of care,Expanded,0.0,0.0,0.0

@@ -1,0 +1,5 @@
+Version,Mean predicted,Gap (pp),Brier score,AUROC,Positives per 100
+Frozen model,7.7%,4.1,0.103,0.647,22.0
+Intercept correction,11.8%,0.1,0.102,0.645,22.2
+Intercept and slope,11.7%,0.1,0.101,0.643,22.3
+Local refit,11.8%,0.1,0.101,0.677,21.4
